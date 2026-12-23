@@ -1,4 +1,4 @@
-# Grand Aurelia Hotel Management System
+# Barveen Hotel Management System
 
 A full-stack, production-style Hotel Management System built with **React (Vite + Tailwind CSS)**, **Node.js**, **Express.js**, and **MongoDB (Mongoose)**.
 
